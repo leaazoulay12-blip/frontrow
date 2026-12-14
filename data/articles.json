@@ -1,5 +1,15 @@
 [
  {
+  "slug": "news-vasseur",
+  "title": "Vasseur walks away",
+  "deck": "Fred Vasseur resigns as Ferrari team principal, with immediate effect. Four seasons, eight wins, no title, and a big seat to fill before 2027.",
+  "section": "News",
+  "tab": "mom",
+  "sport": "F1",
+  "date": "2026-12-14",
+  "latest": true
+ },
+ {
   "slug": "analysis-realmadridmourinho",
   "title": "Perfect in Europe. Fragile at home.",
   "deck": "Six wins from six in the Champions League, eight points behind Barcelona in LaLiga. Two Madrids, one coach — and a big question for the second half of the season.",
@@ -17,7 +27,7 @@
   "tab": "mom",
   "sport": "Boxing",
   "date": "2026-12-12",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "culture-terraceseason",
