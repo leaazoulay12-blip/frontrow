@@ -49,8 +49,20 @@ body{margin:0;background:#EDE8DE;color:#141210}
 @keyframes fr-clip{0%{clip-path:inset(0 100% 0 0)}50%,100%{clip-path:inset(0 0 0 0)}}
 @keyframes fr-band{0%{transform:scaleX(0);transform-origin:0 50%}50%{transform:scaleX(1);transform-origin:0 50%}50.01%{transform:scaleX(1);transform-origin:100% 50%}100%{transform:scaleX(0);transform-origin:100% 50%}}
 /* blocks: quiet fade */
-.fr-motion .fr-rv{opacity:0;transform:translateY(14px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.fr-motion .fr-rv{opacity:0;transform:translateY(18px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
 .fr-motion .fr-rv.is-in{opacity:1;transform:none}
+/* big titles drift with the scroll */
+html.fr-motion,html.fr-motion body{overflow-x:clip}
+.fr-drift{will-change:transform}
+/* big italic lines: words light up while scrolling */
+.fr-sw{opacity:.16;transition:opacity .5s ease}
+.fr-sw.on{opacity:1}
+/* cards and stories rise like a curtain */
+.fr-motion .fr-curtain:not(.is-in){clip-path:inset(100% 0 0 0)}
+.fr-motion .fr-curtain.is-in{animation:fr-curtain 1.15s cubic-bezier(.77,0,.18,1) var(--d,0ms) backwards}
+.fr-motion .fr-curtain.is-in > *{animation:fr-lift 1.3s cubic-bezier(.2,.8,.2,1) var(--d,0ms) backwards}
+@keyframes fr-curtain{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes fr-lift{from{transform:translateY(48px);opacity:0}to{transform:none;opacity:1}}
 /* cards: printed-page lift with a hard ink shadow */
 .fr-card{position:relative;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s cubic-bezier(.2,.8,.2,1)!important}
 .fr-card:hover{opacity:1;transform:translate(-6px,-6px);box-shadow:6px 6px 0 #141210}
