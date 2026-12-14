@@ -1,4 +1,4 @@
-/* FRONT ROW — motion: words rise on scroll, blocks fade in, ticker, progress bar, count-ups. */
+/* FRONT ROW — motion: colour-wipe headlines, soft block reveals, hover states, cursor, progress bar, count-ups. */
 (function () {
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce || !('IntersectionObserver' in window)) return;
@@ -11,28 +11,13 @@
     });
   }, { rootMargin: '0px 0px -24px 0px', threshold: 0.1 });
 
-  /* 1. Split headlines into words (or letters) that rise from a mask */
-  function split(el, letters) {
-    if (el.closest('.fr-split') || el.closest('.fr-overlay')) return;
-    el.classList.add('fr-split');
-    var i = 0;
-    (function walk(node) {
-      Array.prototype.slice.call(node.childNodes).forEach(function (n) {
-        if (n.nodeType === 3) {
-          var parts = letters ? n.textContent.split('') : n.textContent.split(/(\s+)/);
-          var frag = document.createDocumentFragment();
-          parts.forEach(function (p) {
-            if (!p) return;
-            if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p)); return; }
-            var w = document.createElement('span'); w.className = 'fr-w';
-            var inner = document.createElement('span'); inner.className = 'fr-wi';
-            inner.style.setProperty('--i', i++);
-            inner.textContent = p; w.appendChild(inner); frag.appendChild(w);
-          });
-          node.replaceChild(frag, n);
-        } else if (n.nodeType === 1 && !/^(BR|SVG|BUTTON|INPUT)$/.test(n.tagName)) { walk(n); }
-      });
-    })(el);
+  /* 1. Headlines: a band of colour sweeps across, then the title appears under it */
+  function wipe(el) {
+    if (el.closest('.fr-wipe') || el.closest('.fr-overlay')) return;
+    el.classList.add('fr-wipe');
+    var prev = 0, sib = el.previousElementSibling;
+    while (sib) { if (sib.classList.contains('fr-wipe')) prev++; sib = sib.previousElementSibling; }
+    el.style.setProperty('--d', Math.min(prev, 3) * 120 + 'ms');
     io.observe(el);
   }
 
@@ -51,15 +36,14 @@
       if (el.closest('.fr-card, .fr-story, a, button, .fr-overlay')) return;
       if (el.tagName === 'H1' || el.tagName === 'H2' || el.closest('blockquote') || isBig(el)) {
         if (/^\d{1,3}$/.test(el.textContent.trim())) { prepCount(el); return; }
-        var masthead = el.tagName === 'H1' && el.textContent.trim().length <= 10;
-        split(el, masthead);
+        wipe(el);
       }
     });
     // blocks
     var n = 0;
     scope.querySelectorAll(BLOCKS).forEach(function (el) {
-      if (el.classList.contains('fr-rv') || el.classList.contains('fr-split') || el.closest('.fr-overlay')) return;
-      if (el.querySelector('.fr-split') && !el.classList.contains('fr-card')) return; // the words already move
+      if (el.classList.contains('fr-rv') || el.classList.contains('fr-wipe') || el.closest('.fr-overlay')) return;
+      if (el.querySelector('.fr-wipe') && !el.classList.contains('fr-card')) return; // the words already move
       el.classList.add('fr-rv');
       var sib = el.parentNode ? Array.prototype.indexOf.call(el.parentNode.children, el) : 0;
       el.style.setProperty('--d', Math.min(sib, 6) * 70 + 'ms');
@@ -84,18 +68,6 @@
       if (p < 1) requestAnimationFrame(f);
     }
     requestAnimationFrame(f);
-  }
-
-  /* 4. Ticker band under the masthead (home page) */
-  function ticker() {
-    var nav = document.querySelector('header nav');
-    if (!nav || !document.getElementById('latest-grid')) return;
-    var words = ['Sport', 'Culture', 'Business', 'Fashion', 'Music', 'Moments', 'Game Analysis', 'Sports 101', 'Beyond the final whistle'];
-    var row = words.map(function (w) { return '<span>' + w + '</span><i>●</i>'; }).join('');
-    var band = document.createElement('div');
-    band.className = 'fr-ticker'; band.setAttribute('aria-hidden', 'true');
-    band.innerHTML = '<div class="fr-ticker-track">' + row + row + '</div>';
-    nav.parentNode.insertBefore(band, nav.nextSibling);
   }
 
   /* 5. Reading progress bar (article pages) */
@@ -125,8 +97,24 @@
     }, { passive: true });
   }
 
+  /* 7. Desktop cursor: a small dot that becomes a "Read" disc over stories */
+  function cursor() {
+    if (!matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    var c = document.createElement('div'); c.className = 'fr-cursor'; c.innerHTML = '<span>Read</span>';
+    document.body.appendChild(c); root.classList.add('fr-has-cursor');
+    var x = -100, y = -100, cx = x, cy = y;
+    addEventListener('mousemove', function (e) { x = e.clientX; y = e.clientY; c.classList.add('on'); }, { passive: true });
+    document.addEventListener('mouseleave', function () { c.classList.remove('on'); });
+    document.addEventListener('mouseover', function (e) {
+      var t = e.target.closest('a, button, input, label');
+      c.classList.toggle('read', !!(t && t.matches('.fr-card, .fr-story, .fr-result')));
+      c.classList.toggle('link', !!t && !c.classList.contains('read'));
+    });
+    (function loop() { cx += (x - cx) * 0.22; cy += (y - cy) * 0.22; c.style.transform = 'translate(' + cx + 'px,' + cy + 'px)'; requestAnimationFrame(loop); })();
+  }
+
   function start() {
-    ticker(); scan(); progress(); drift();
+    scan(); cursor(); progress(); drift();
     // cards drawn later from articles.json, and tab changes
     ['latest-grid', 'explore-body', 'explore-tabs'].forEach(function (id) {
       var el = document.getElementById(id);
@@ -134,7 +122,7 @@
     });
     // safety: never leave anything hidden
     setTimeout(function () {
-      document.querySelectorAll('.fr-rv:not(.is-in), .fr-split:not(.is-in)').forEach(function (el) {
+      document.querySelectorAll('.fr-rv:not(.is-in), .fr-wipe:not(.is-in)').forEach(function (el) {
         var r = el.getBoundingClientRect(); if (r.top < innerHeight && r.bottom > 0) el.classList.add('is-in');
       });
     }, 2500);
