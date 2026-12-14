@@ -20,3 +20,6 @@ Sports & culture journal by [@fronntrow](https://instagram.com/fronntrow). Stati
 4. Commit and push to `main`. Vercel publishes automatically.
 
 Rules: no photos, English, facts checked, all times in UTC.
+
+## Motion
+Every page loads `/assets/motion.js` right after `/assets/site.js`. Keep both script tags in new articles: they make headlines rise and blocks fade in on scroll.
