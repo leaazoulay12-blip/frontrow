@@ -1,5 +1,7 @@
 # FRONT ROW
 
+Live site: https://frontrow-magazine.com — use this address in any message or link.
+
 Sports & culture journal by [@fronntrow](https://instagram.com/fronntrow). Static site, deployed on Vercel (no build step).
 
 ## How the site is organised
