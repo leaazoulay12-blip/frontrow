@@ -94,10 +94,11 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.75}
 <footer style="max-width: 1440px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 56px) 40px; display: flex; flex-direction: column; gap: 32px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; border-top: 3px solid #141210; padding-top: 24px">
 <p class="anton" style="margin: 0; font-size: clamp(56px, 8vw, 120px)">Sit in the <span style="color: #1D3FBF">front row.</span></p>
-<form onsubmit="event.preventDefault()" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end">
+<form action="https://buttondown.com/api/emails/embed-subscribe/frontrow" method="post" target="_blank" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; max-width: 520px">
 <label style="display: flex; flex-direction: column; gap: 6px" class="mono">The weekly letter
-<input type="email" placeholder="your@email.com" style="min-height: 48px; min-width: 260px; padding: 0 14px; border: 2px solid #141210; background: #F6F2EA; font: 15px 'Newsreader', serif"></label>
+<input type="email" name="email" required autocomplete="email" placeholder="your@email.com" style="min-height: 48px; min-width: 260px; padding: 0 14px; border: 2px solid #141210; background: #F6F2EA; font: 15px 'Newsreader', serif"></label>
 <button type="submit" style="min-height: 48px; padding: 0 22px; border: 0; background: #141210; color: #F6F2EA; font-family: 'Archivo', sans-serif; font-weight: 800; font-stretch: 75%; text-transform: uppercase; letter-spacing: .05em; font-size: 15px">Subscribe</button>
+<p class="mono" style="flex-basis: 100%; margin: 4px 0 0; font-size: 10px; line-height: 1.6; text-transform: none; letter-spacing: .02em">One email a week, no spam. We only use your email for the newsletter, via Buttondown. Unsubscribe anytime.</p>
 </form>
 </div>
 <div class="mono" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px">
