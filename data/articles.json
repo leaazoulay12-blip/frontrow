@@ -1,5 +1,25 @@
 [
  {
+  "slug": "analysis-citychelsea",
+  "title": "Man City 3–3 Chelsea: nobody could hold on",
+  "deck": "Six goals, two Chelsea leads, two City comebacks, one own goal and eleven minutes of stoppage time. Maresca against his old club ends with a point each.",
+  "section": "Game Analysis",
+  "tab": "ana",
+  "sport": "Football",
+  "date": "2026-12-15",
+  "latest": true
+ },
+ {
+  "slug": "news-celticscup",
+  "title": "Boston lifts the Cup",
+  "deck": "The Celtics beat Wembanyama's Spurs 94–84 at historic Hinkle Fieldhouse to win their first NBA Cup. Tatum is MVP, Paul George owns the fourth quarter.",
+  "section": "News",
+  "tab": "mom",
+  "sport": "Basketball",
+  "date": "2026-12-15",
+  "latest": true
+ },
+ {
   "slug": "news-vasseur",
   "title": "Vasseur walks away",
   "deck": "Fred Vasseur resigns as Ferrari team principal, with immediate effect. Four seasons, eight wins, no title, and a big seat to fill before 2027.",
@@ -57,7 +77,7 @@
   "tab": "mom",
   "sport": "MotoGP",
   "date": "2026-12-13",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "culture-gtavicecity",
@@ -67,7 +87,7 @@
   "tab": "cult",
   "sport": "NBA",
   "date": "2026-12-13",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "culture-coolmerch",
