@@ -13,7 +13,7 @@ Sports & culture journal by [@fronntrow](https://instagram.com/fronntrow). Stati
 
 ## Adding an article
 
-1. Copy an existing article of the same kind (e.g. `analysis-arsenalreal.html`, `news-joshua.html`, `sports101-boxing.html`) to `<new-slug>.html` and rewrite its content. Keep the header (menu button), fonts, classes and footer.
+1. Copy an existing article of the same kind (e.g. `analysis-arsenalreal.html`, `news-joshua.html`, `sports101-boxing.html`) to `<new-slug>.html` and rewrite its content. Keep the whole `<head>` (fonts, manifest and app icon links), the header (menu button), classes and footer.
 2. Add an entry at the top of `data/articles.json`:
    `{"slug","title","deck","section","tab","sport","date":"YYYY-MM-DD","latest":true}`
    - `section`: Game Analysis, News, Performance, Business & Strategy, Sport × Culture, Moments, Analysis, The Agenda, Sports 101
@@ -25,3 +25,6 @@ Rules: no photos, English, facts checked, all times in UTC.
 
 ## Motion
 Every page loads `/assets/motion.js` right after `/assets/site.js`. Keep both script tags in new articles: they make headlines rise and blocks fade in on scroll.
+
+## App icon & home screen
+`manifest.webmanifest` + `assets/icons/` (made from the FRONT ROW script logo). Every page links them in its `<head>`, so "Add to Home Screen" opens the site full screen (standalone) with the logo as its icon.
