@@ -1,5 +1,15 @@
 [
  {
+  "slug": "culture-influencers",
+  "title": "Are influencers bad for sport?",
+  "deck": "A drivers' parade full of celebrities, a paddock pass revoked, a Grand Slam that says no. When the game becomes a lifestyle event, who is the show really for?",
+  "section": "Sport × Culture",
+  "tab": "cult",
+  "sport": "Multi-sport",
+  "date": "2026-12-17",
+  "latest": true
+ },
+ {
   "slug": "analysis-psgsundowns",
   "title": "PSG 2–0 Sundowns: Paris keep the world",
   "deck": "Ferran Torres just before the break, 19-year-old Quentin Ndjantou at the death. PSG keep the Intercontinental Cup in Doha and end Sundowns' dream of an African first.",
@@ -57,7 +67,7 @@
   "tab": "mom",
   "sport": "F1",
   "date": "2026-12-14",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "analysis-realmadridmourinho",
