@@ -1,5 +1,35 @@
 [
  {
+  "slug": "analysis-49erschargers",
+  "title": "49ers 31–21 Chargers: a dress rehearsal",
+  "deck": "Purdy throws three touchdowns, McCaffrey takes one 50 yards and San Francisco wins a seventh straight. They won in the stadium that hosts the Super Bowl. They also lost two stars to injury.",
+  "section": "Game Analysis",
+  "tab": "ana",
+  "sport": "NFL",
+  "date": "2026-12-18",
+  "latest": true
+ },
+ {
+  "slug": "performance-doncic",
+  "title": "Luka 31, Minnesota 30",
+  "deck": "First game back from injury, twelve minutes, thirty-one points. Luka Dončić broke a Lakers record held by Kobe Bryant and outscored a whole team on his own. Then it got complicated.",
+  "section": "Performance",
+  "tab": "mom",
+  "sport": "Basketball",
+  "date": "2026-12-18",
+  "latest": true
+ },
+ {
+  "slug": "news-carabaosemis",
+  "title": "Four clubs, one Wembley",
+  "deck": "Everton against Manchester City, Liverpool against Crystal Palace. The holders, a new manager, a 31-year wait and the Premier League's bottom club: the Carabao Cup semi-finals have a story each.",
+  "section": "News",
+  "tab": "mom",
+  "sport": "Football",
+  "date": "2026-12-18",
+  "latest": true
+ },
+ {
   "slug": "culture-influencers",
   "title": "Are influencers bad for sport?",
   "deck": "Celebrity parades, free paddock passes, ring lights at the US Open and a Wimbledon that says no. A long read on who sport is really being staged for, and where the line should be.",
@@ -37,7 +67,7 @@
   "tab": "s101",
   "sport": "Basketball",
   "date": "2026-12-16",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "analysis-citychelsea",
@@ -47,7 +77,7 @@
   "tab": "ana",
   "sport": "Football",
   "date": "2026-12-15",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "news-celticscup",
@@ -57,7 +87,7 @@
   "tab": "mom",
   "sport": "Basketball",
   "date": "2026-12-15",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "news-vasseur",
