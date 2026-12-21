@@ -1,5 +1,35 @@
 [
  {
+  "slug": "analysis-arsenalmanutd",
+  "title": "Arsenal 3–2 Man Utd: top and bottom",
+  "deck": "Three goals in 49 minutes, then a long, nervous wait. Arsenal stay six points clear at the top. Manchester United will spend Christmas at the very bottom of the table, for only the third time in their history.",
+  "section": "Game Analysis",
+  "tab": "ana",
+  "sport": "Football",
+  "date": "2026-12-21",
+  "latest": true
+ },
+ {
+  "slug": "performance-flagg",
+  "title": "Forty-eight, then the bench",
+  "deck": "In his last game as a teenager, Cooper Flagg scored 48, then asked to sit down with five minutes left. The crowd booed. He laughed. He turns 20 today with a pile of records that used to belong to LeBron James.",
+  "section": "Performance",
+  "tab": "mom",
+  "sport": "Basketball",
+  "date": "2026-12-21",
+  "latest": true
+ },
+ {
+  "slug": "sports101-nfl",
+  "title": "The NFL, explained before the playoffs.",
+  "deck": "Downs, touchdowns, conferences, wild cards and why a game can end 13–13. Everything you need before the playoffs start in January and the Super Bowl lands on Valentine's Day.",
+  "section": "Sports 101",
+  "tab": "s101",
+  "sport": "NFL",
+  "date": "2026-12-21",
+  "latest": true
+ },
+ {
   "slug": "analysis-49erschargers",
   "title": "49ers 31–21 Chargers: a dress rehearsal",
   "deck": "Purdy throws three touchdowns, McCaffrey takes one 50 yards and San Francisco wins a seventh straight. They won in the stadium that hosts the Super Bowl. They also lost two stars to injury.",
@@ -37,7 +67,7 @@
   "tab": "cult",
   "sport": "Multi-sport",
   "date": "2026-12-17",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "analysis-psgsundowns",
@@ -47,7 +77,7 @@
   "tab": "ana",
   "sport": "Football",
   "date": "2026-12-16",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "performance-wembanyama",
@@ -57,7 +87,7 @@
   "tab": "mom",
   "sport": "Basketball",
   "date": "2026-12-16",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "sports101-basketball",
