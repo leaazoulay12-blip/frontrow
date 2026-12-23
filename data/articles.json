@@ -1,5 +1,35 @@
 [
  {
+  "slug": "analysis-patriotschiefs",
+  "title": "Patriots 23–20 Chiefs: eight seconds",
+  "deck": "A backup quarterback with sore ribs, a 56-yard kick and a touchdown with eight seconds left. New England win at Arrowhead, and Patrick Mahomes has the quietest night of his career.",
+  "section": "Game Analysis",
+  "tab": "ana",
+  "sport": "NFL",
+  "date": "2026-12-22",
+  "latest": true
+ },
+ {
+  "slug": "news-nbachristmas",
+  "title": "Five games under the tree",
+  "deck": "The champions against Wembanyama, Giannis in green territory, LeBron back in L.A. wearing the other jersey. The NBA's Christmas Day is stacked, and here's when to watch, in UTC.",
+  "section": "News",
+  "tab": "mom",
+  "sport": "Basketball",
+  "date": "2026-12-23",
+  "latest": true
+ },
+ {
+  "slug": "analysis-deportivoreal",
+  "title": "Deportivo 0–3 Real Madrid: closing the year",
+  "deck": "Two from Mbappé, one from Bellingham, two big saves from Courtois. Madrid finish 2026 with a clean win in A Coruña, but they go into the break eight points behind Barcelona.",
+  "section": "Game Analysis",
+  "tab": "ana",
+  "sport": "Football",
+  "date": "2026-12-20",
+  "latest": true
+ },
+ {
   "slug": "analysis-arsenalmanutd",
   "title": "Arsenal 3–2 Man Utd: top and bottom",
   "deck": "Three goals in 49 minutes, then a long, nervous wait. Arsenal stay six points clear at the top. Manchester United will spend Christmas at the very bottom of the table, for only the third time in their history.",
@@ -37,7 +67,7 @@
   "tab": "ana",
   "sport": "NFL",
   "date": "2026-12-18",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "performance-doncic",
@@ -47,7 +77,7 @@
   "tab": "mom",
   "sport": "Basketball",
   "date": "2026-12-18",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "news-carabaosemis",
@@ -57,7 +87,7 @@
   "tab": "mom",
   "sport": "Football",
   "date": "2026-12-18",
-  "latest": true
+  "latest": false
  },
  {
   "slug": "culture-influencers",
